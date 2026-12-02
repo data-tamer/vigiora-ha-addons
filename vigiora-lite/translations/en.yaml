@@ -1,0 +1,11 @@
+configuration:
+  recordings_path:
+    name: Recordings folder
+    description: >-
+      Where recordings are kept, under /media or /share (default
+      /media/vigiora, visible in Home Assistant's Media browser). Recordings
+      write all day: on a Raspberry Pi use an SSD, not the microSD card.
+network:
+  8080/tcp: Vigiora web app and API
+  8555/tcp: Live video (WebRTC)
+  8555/udp: Live video (WebRTC)

@@ -1,0 +1,6 @@
+# Home Assistant add-on repository: Vigiora.
+# Add https://github.com/data-tamer/vigiora-ha-addons in Settings → Add-ons
+# → Add-on store → ⋮ → Repositories.
+name: Vigiora add-ons
+url: https://vigiora.com
+maintainer: Vigiora <contact@vigiora.com>
